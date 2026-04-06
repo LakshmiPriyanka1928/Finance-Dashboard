@@ -1,0 +1,103 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 15px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card:nth-child(1) { background: #00c6ff; }
+.card:nth-child(2) { background: #00b894; }
+.card:nth-child(3) { background: #d63031; }
+
+/* Chart */
+.chart {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.bar {
+  margin-bottom: 10px;
+}
+
+.bar-fill {
+  background: #6c5ce7;
+  color: white;
+  padding: 6px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.bar-fill:hover {
+  background: #4834d4;
+}
+
+/* Transactions */
+.transactions {
+  margin-top: 15px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.transaction-item:hover {
+  transform: scale(1.02);
+}
+
+/* Button */
+.btn {
+  margin-top: 15px;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
